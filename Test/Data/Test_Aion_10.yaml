@@ -1,0 +1,40 @@
+interferometer:
+  W_A: 2.697e15                # Atomic transition frequency (rad/s)
+  z1: 0                     # First atom cloud position (m)
+  z2: 4.86                   # Second atom cloud position (m)
+  L: 10                       # Length of interferometer arms (m)
+  n: 1000                      # Pulse number or splitting parameter
+  N_atom: 1.0e8                # Number of atoms
+  T: 0.74                       # Total interrogation time (s)
+  delta_t: 1.5                 # Time step (s)
+  T_int: 1.0e8                 # Integration time (s)
+  angle_approximation: False          # Whether to use angle approximation in calculations
+  S_phi: 1e-8                  # Phase noise spectral density (rad^2/Hz)
+  laser_noise_density: 1e-5             # rad^2/Hz
+  resonant_mode: False
+  number_diamonds: 20
+  transition: clock
+
+SPID:
+  angle_dm_kick: 0.99            # cos(angle)
+  nA: 1000
+  nB: 1000
+  vA: 8.55 #8.55
+  vB: 8.55 #9.99
+  close_k: True # keff the same for both arms!
+
+ULDM:
+  dme: True 
+  de: False
+# Gravity Gradient Noise (GGN) Parameters
+noise:
+  asn_noise: True
+  laser_noise: True
+  ggn_noise:
+    use: True 
+    type: "high"               # Noise model type
+    s: 0.36                    # Seismic attenuation parameter
+    q: 0.88                    # Seismic coupling parameter
+    c_h: 205                   # Coupling constant
+    type: grad
+    #noise_data: "ggn_high_data.csv"  # Path to noise data file

@@ -1,0 +1,257 @@
+Sr87:
+  A: 87
+  Z: 38
+  QMA: -6.011595041022979e-3                     # Axionic mass charge of Sr87
+  QwA: -0.552e-5                      # Axionic frequency charge of Sr87
+  m0: 86.908877124            # Atomic mass of Sr87 (in atomic mass units)  
+  w0: 2698641213909531.5                # Atomic transition frequency (rad/s)
+  Qwde: 2.06
+  Qwdm: 0.003e-4
+  Qwdeltam: 1e-9
+  lambda: 698e-9
+  kL: 9001698.147821756 # in 1/m
+  v0: 9.0
+Sr84: 
+  A: 84
+  Z: 38
+  QMA: Nan                     # Axionic mass charge of Sr86
+  QwA: Nan                      # Axionic frequency charge of Sr86
+  m0: 83.913425275            # Atomic mass of Sr86 (in atomic mass units) 
+  w0: 2.73e15                # Atomic transition frequency (rad/s)
+  Qwde: 2.06
+  Qwdm: 0.003e-4
+  Qwdeltam: 1e-9
+
+Sr86: 
+  A: 86
+  Z: 38
+  QMA: -6.0127504700917545e-3                     # Axionic mass charge of Sr86
+  QwA: -0.554e-5                      # Axionic frequency charge of Sr86
+  m0: 85.909260204             # Atomic mass of Sr86 (in atomic mass units) 
+  w0: 2.73e15                # Atomic transition frequency (rad/s)
+  Qwde: 2.06
+  Qwdm: 0.003e-4
+  Qwdeltam: 1e-9
+
+Sr88: 
+  A: 88
+  Z: 38
+  QMA: -6.01004615170375e-3                     # Axionic mass charge of Sr88
+  QwA: -0.550e-5                      # Axionic frequency charge of Sr88
+  m0: 87.905612124             # Atomic mass of Sr88 (in atomic mass units)
+  w0: 2.73e15                # Atomic transition frequency (rad/s)
+  Qwde: 2.06
+  Qwdm: 0.003e-4
+  Qwdeltam: 1e-9
+
+Rb87:
+  A: 87
+  Z: 37
+  QMA: -6.000395931914582e-3                     # Axionic mass charge of Rb87
+  QwA: 0                    # Axionic frequency charge of Rb87
+  m0: 87 #86.909180520            # Atomic mass of Rb87 (in atomic mass units)  
+  w0: 6.8e9                # Atomic transition frequency (rad/s)
+  kL: 8055365.778435366    # wave number of Bragg transmission in 1/m
+  Qwde: 2.34
+  Qwdm: -670e-4
+  Qwdeltam: -1.73e-2 #v0: 8.429826 # m/s
+  vr: 5.8845e-3
+  lambda: 780e-9 # 780e-9 # in m
+  
+
+Rb85:
+  A: 85
+  Z: 37
+  QMA: -6.004162105391841e-3                     # Axionic mass charge of Rb85
+  QwA: 0                     # Axionic frequency charge of Rb85
+  m0: 84.911789732           # Atomic mass of Rb85 (in atomic mass units)
+  w0: 6.8e9                # Atomic transition frequency (rad/s)
+  kL: 7873665.798470659    # wave number of Bragg transmission in 1/m
+  Qwde: Nan
+  Qwdm: Nan
+  Qwdeltam: Nan #v0: 8.429826 # m/s
+  vr: 5.8845e-3
+  lambda: 798e-9 # in m
+
+Yb168:
+  A: 168
+  Z: 70
+  QMA: Nan
+  QwA: Nan
+  m0: 167.933896895
+  w0: 3.39e15
+  Qwde: 2.31
+  Qwdm: 0.002e-4
+  Qwdeltam: 1e-9
+  kL: 1.574733e7 # in 1/m
+  v0: 9.874089 # m/s
+  
+Yb170:
+  A: 170
+  Z: 70
+  QMA: Nan
+  QwA: -1.206e-5 
+  m0: 170 #169.934761837
+  w0: 3256546397615665.5
+  kL: 15733136.286006575  # in 1/m
+  lambda: 399.36e-9 # in m
+  
+
+Yb172:
+  A: 172
+  Z: 70
+  QMA: Nan
+  QwA: Nan
+  m0: 171.936381469
+  w0: 3.39e15
+  Qwde: 2.31
+  Qwdm: 0.002e-4
+  Qwdeltam: 1e-9  
+  kL: 1.574733e7 # in 1/m
+  v0: 9.874089 # m/s
+  
+Yb173:
+  A: 173
+  Z: 70
+  QMA: Nan
+  QwA: Nan
+  m0: 172.938210787
+  w0: 3.39e15
+  Qwde: 2.31
+  Qwdm: 0.002e-4
+  Qwdeltam: 1e-9
+  kL: 1.574733e7 # in 1/m
+  v0: 9.874089 # m/s
+  
+Yb174:
+  A: 174
+  Z: 70
+  QMA: Nan
+  QwA: -1.206e-5 
+  m0: 174 #173.938862089
+  w0: 3256546397615665.5
+  kL: 15733136.286006575  # in 1/m
+  lambda: 399.36e-9 #399.36e-9 # in m
+  
+Yb171:
+  A: 171
+  Z: 70
+  QMA: -6.133654848307191e-3                     # Axionic mass charge of Yb171
+  QwA: -1.206e-5                      # Axionic frequency charge of Yb171
+  m0: 171 # 170.936325799              # atomic weight (no electrons???)
+  w0: 3256546397615665.5
+  Qwde: 2.31
+  Qwdm: 0.002e-4
+  Qwdeltam: 1e-9
+  kL: 15733136.286006575 # in 1/m v0: 9.874089 # m/s
+  vr:  # mm/s 
+  lambda: 399.36e-9 # in m
+
+Yb171AICE:
+  A: 171
+  Z: 70
+  QMA: -6.133654848307191e-3                     # Axionic mass charge of Yb171
+  QwA: -1.206e-5                      # Axionic frequency charge of Yb171
+  m0: 171 #170.936325799              # atomic weight (no electrons???)
+  w0: 3258912746209088.5
+  Qwde: 2.31
+  Qwdm: 0.002e-4
+  Qwdeltam: 1e-9
+  kL: 10870562.815189594 # in 1/m
+  v0: 9.874089 # m/s
+  vr:  # mm/s 
+  lambda: 578e-9 # in m
+
+Yb176:
+  A: 176
+  Z: 70
+  QMA: -6.123465719313218e-3                     # Axionic mass charge of Yb176
+  QwA: -1.194e-5                      # Axionic frequency charge of Yb176
+  m0: 175.942571683
+  w0: 3.39e15
+  Qwde: 2.31
+  Qwdm: 0.002e-4
+  Qwdeltam: 1e-9
+  kL: 1.574733e7 # in 1/m
+  v0: 9.874089 # m/s
+
+K39:
+  A: 39
+  Z: 19
+  QMA: -5.786130494106005e-3                     # Axionic mass charge of K39
+  QwA: 0                      # Axionic frequency charge of K39
+  m0: 38.963706679            # Atomic mass of K39 (in atomic mass units)  
+  w0: 2446300736764744.0                # Atomic transition frequency (rad/s)
+  kL: 8159980.918415046
+  v0: 8
+  Qwde: Nan
+  Qwdm: Nan
+  Qwdeltam: Nan
+
+K41:
+  A: 41
+  Z: 19
+  QMA: -5.797608612934537e-3                     # Axionic mass charge of K41
+  QwA: 0                      # Axionic frequency charge of K41
+  m0: 40.961825762            # Atomic mass of K41 (in atomic mass units)
+  lambda: 770e-9
+  w0: 2446300736764744.0                # Atomic transition frequency (rad/s)
+  kL: 8159980.918415046
+  v0: 8 
+  Qwde: Nan
+  Qwdm: Nan
+  Qwdeltam: Nan
+  
+Ca40:
+  A: 40 
+  Z: 20
+  QMA: -68.715e-3                   # Axionic mass charge of Ca40
+  QwA: -0.188e-5                      # Axionic frequency charge of Ca40
+  w0: 2.87e15
+  Qwde: 2.02
+  Qwdm: 0.007e-4
+  Qwdeltam: 0
+
+Ca44:
+  A: 44
+  Z: 20
+  QMA: -68.738e-3                     # Axionic mass charge of Ca44
+  QwA: -0.182e-5                      # Axionic frequency charge of Ca44
+  w0: 2.87e15
+  Qwde: 2.03
+  Qwdm: 0.006e-4
+  Qwdeltam: 1e-9
+
+Hg196: 
+  A: 196
+  Z: 80
+  QMA: -69.077e-3                    # Axionic mass charge of Hg196
+  QwA: -0.684e-5                     # Axionic frequency charge of Hg196
+  w0: 7.45e15
+  m0: 195.965832649
+  Qwde: 2.81
+  Qwdm: 0.001e-4
+  Qwdeltam: 1e-9
+
+Hg202: 
+  A: 202
+  Z: 80 
+  QMA: -69.066e-3                    # Axionic mass charge of Hg202
+  QwA: -0.677e-5                     # Axionic frequency charge of Hg202
+  w0: 7.45e15
+  m0: 201.970643011
+  Qwde: 2.81
+  Qwdm: 0.001e-4
+  Qwdeltam: 1e-9
+
+Li7:
+  A: 7
+  Z: 3
+  QMA: Nan
+  QwA: Nan
+  m0: 7.01600455
+  lambda: 670e-9
+  kL: 9377888.518178487
+  w0: 2811420249714706.5
+
+
