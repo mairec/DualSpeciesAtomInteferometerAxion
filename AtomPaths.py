@@ -61,14 +61,6 @@ average_path_yb2 = (z2Yb_up + z2Yb_down)/2
 average_path_rb1 = (z1RB_up + z1RB_down)/2
 average_path_rb2 = (z2RB_up + z2RB_down)/2
 
-fig1, ax1 = plt.subplots()
-
-ax1.plot(t1[1:], z1Yb_up[1:] - z1Yb_down[1:])
-ax1.plot(t2[:-1], z2Yb_up[:-1] - z2Yb_down[:-1])
-ax1.plot(t1[1:], z1RB_up[1:] - z1RB_down[1:])
-ax1.plot(t2[:-1], z2RB_up[:-1] - z2RB_down[:-1])
-ax1.set_yscale("log")
-plt.show()
 
 
 fig, ax = plt.subplots()
@@ -98,17 +90,3 @@ for i in range(len(t1)):
     G_testRb2[i] = AI.G_seismic(0, 1e-2*2*np.pi, 0, 0, z2RB_up[i]) -  AI.G_seismic(0, 1e-2*2*np.pi, 0, 0, z2RB_down[i])
     G_testYb1[i] = AI.G_seismic(0, 1e-2*2*np.pi, 0, 0, z1Yb_up[i]) -  AI.G_seismic(0, 1e-2*2*np.pi, 0, 0, z1Yb_down[i])
     G_testYb2[i] = AI.G_seismic(0, 1e-2*2*np.pi, 0, 0, z2Yb_up[i]) -  AI.G_seismic(0, 1e-2*2*np.pi, 0, 0, z2Yb_down[i])
-
-fig2, ax2 = plt.subplots()
-ax2.plot(average_path_rb1, (G_testYb1 * atom_config["Yb170"]["m0"] - G_testRb1 * atom_config["Rb87"]["m0"]),c = "b", label = "difference")
-
-ax2.plot(average_path_yb1, atom_config["Yb170"]["m0"]*G_testYb1, label = "Yb", c = "r")
-
-ax2.plot(average_path_rb1, atom_config["Rb87"]["m0"]*G_testRb1, c = "g", label = "Rb")
-
-ax2.legend(loc = "best")
-ax2.set_xlim(-1, 1)
-ax2.set_ylim(-50, 50)
-ax2.set_xlabel("z")
-ax2.set_ylabel("G")
-plt.show()
